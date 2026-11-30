@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.Rendering.Universal;
+using UnityEngine.SceneManagement;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -18,7 +19,12 @@ public class PlayerMovement : MonoBehaviour
 
     [SerializeField] GameObject canvasPressClimb;
 
-    void Onnable()
+    void OnEnable()
+    {
+        Time.timeScale = 1f;
+    }
+
+    void OnLevelLoaded(Scene scene, LoadSceneMode mode)
     {
         Time.timeScale = 1f;
     }

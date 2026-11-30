@@ -27,13 +27,19 @@ public class UiManager : MonoBehaviour
         HealthCanvas.SetActive(true);
         CoinCanvas.SetActive(true);
         PauseButton.SetActive(true);
-        Time.timeScale = 1f;
+        for(int i = 0; i < 5; i++)
+        {
+            Time.timeScale = 1f;
+        }
         PauseMenuPanel.SetActive(false);
     }
 
     public void Restart()
     {
-        Time.timeScale = 1f;
+        for(int i = 0; i < 5; i++)
+        {
+            Time.timeScale = 1f;
+        }
         UnityEngine.SceneManagement.SceneManager.LoadScene(UnityEngine.SceneManagement.SceneManager.GetActiveScene().buildIndex);
     }
 
