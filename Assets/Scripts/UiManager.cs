@@ -34,6 +34,15 @@ public class UiManager : MonoBehaviour
         PauseMenuPanel.SetActive(false);
     }
 
+    public void StartButton()
+    {
+        UnityEngine.SceneManagement.SceneManager.LoadScene(UnityEngine.SceneManagement.SceneManager.GetActiveScene().buildIndex+1);
+    }
+    public void Quit()
+    {
+        Application.Quit();
+    }
+
     public void Restart()
     {
         for(int i = 0; i < 5; i++)
