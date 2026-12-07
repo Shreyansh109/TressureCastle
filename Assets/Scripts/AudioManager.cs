@@ -18,6 +18,9 @@ public class AudioManager : MonoBehaviour
     [SerializeField] AudioClip runSound;
     [SerializeField] AudioClip hazardsSound;
 
+    [Header("Enemy Sound")]
+    [SerializeField] AudioClip enemyDieSound;
+
 
     bool DieSFXplayed = false;
     Vector2 movementInput;
@@ -75,6 +78,12 @@ public class AudioManager : MonoBehaviour
             DeathAudioSource.Play();
             DieSFXplayed = true;
         }else return;
+    }
+
+
+    public void EnemyDieAudio()
+    {
+        playerAudioSource.PlayOneShot(enemyDieSound);
     }
 
 }

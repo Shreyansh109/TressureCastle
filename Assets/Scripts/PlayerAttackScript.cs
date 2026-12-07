@@ -3,13 +3,16 @@ using UnityEngine;
 public class PlayerAttackScript : MonoBehaviour
 {
     [SerializeField] private ParticleSystem enemyDiePS;
+    
     BoxCollider2D feetCollider;
     PlayerMovement playerMovement;
+    private AudioManager audioManager;
 
     void Start()
     {
         feetCollider = GetComponent<BoxCollider2D>();
         playerMovement = GetComponent<PlayerMovement>();
+        audioManager = GetComponent<AudioManager>();
     }
 
 
@@ -25,6 +28,7 @@ public class PlayerAttackScript : MonoBehaviour
             if (enemyDiePS != null)
             {
                 enemyDiePS.Play();
+                audioManager.EnemyDieAudio();
             }
             Destroy(collision.gameObject, 0.1f);
         }
