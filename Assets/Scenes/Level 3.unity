@@ -60224,14 +60224,6 @@ PrefabInstance:
       propertyPath: AnimatedTarget
       value: 
       objectReference: {fileID: 1099582294}
-    - target: {fileID: 2624832917685313571, guid: a0ff333a8cb14c44e9bb3db9370b1d2c, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -24.20682
-      objectReference: {fileID: 0}
-    - target: {fileID: 2624832917685313571, guid: a0ff333a8cb14c44e9bb3db9370b1d2c, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 8.805881
-      objectReference: {fileID: 0}
     - target: {fileID: 3781721379751771914, guid: a0ff333a8cb14c44e9bb3db9370b1d2c, type: 3}
       propertyPath: m_LocalPosition.x
       value: 20.29682
@@ -60271,22 +60263,6 @@ PrefabInstance:
     - target: {fileID: 3781721379751771914, guid: a0ff333a8cb14c44e9bb3db9370b1d2c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4306826516012793126, guid: a0ff333a8cb14c44e9bb3db9370b1d2c, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -24.20682
-      objectReference: {fileID: 0}
-    - target: {fileID: 4306826516012793126, guid: a0ff333a8cb14c44e9bb3db9370b1d2c, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 8.805881
-      objectReference: {fileID: 0}
-    - target: {fileID: 6680092983395732664, guid: a0ff333a8cb14c44e9bb3db9370b1d2c, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -24.20682
-      objectReference: {fileID: 0}
-    - target: {fileID: 6680092983395732664, guid: a0ff333a8cb14c44e9bb3db9370b1d2c, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 8.805881
       objectReference: {fileID: 0}
     - target: {fileID: 7021842215285685730, guid: a0ff333a8cb14c44e9bb3db9370b1d2c, type: 3}
       propertyPath: BoundingShape2D
