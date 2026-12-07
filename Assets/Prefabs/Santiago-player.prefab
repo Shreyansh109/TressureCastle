@@ -5745,6 +5745,7 @@ MonoBehaviour:
   jumpSound: {fileID: 8300000, guid: 8a40ea6a3601db241aa3369e15736aa6, type: 3}
   runSound: {fileID: 8300000, guid: db95a801cd85fed499932d0d362f6f45, type: 3}
   hazardsSound: {fileID: 8300000, guid: 05c5569ef69bc4c459a07b5fb2fb92f7, type: 3}
+  enemyDieSound: {fileID: 8300000, guid: dd375160627d7f44485b2344a5cd0739, type: 3}
 --- !u!114 &6046188361856742668
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5894,6 +5895,8 @@ MonoBehaviour:
   ControlCanvas: {fileID: 0}
   HealthCanvas: {fileID: 0}
   CoinCanvas: {fileID: 0}
+  PauseMenuPanel: {fileID: 0}
+  PauseButton: {fileID: 0}
 --- !u!1001 &7422054054718892317
 PrefabInstance:
   m_ObjectHideFlags: 0

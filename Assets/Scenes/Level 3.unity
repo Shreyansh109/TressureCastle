@@ -59771,10 +59771,6 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1009596325}
     - target: {fileID: 7576310624598845687, guid: 72e37a55fa077fe4fa380a145c757d55, type: 3}
-      propertyPath: enemyDieSound
-      value: 
-      objectReference: {fileID: 8300000, guid: dd375160627d7f44485b2344a5cd0739, type: 3}
-    - target: {fileID: 7576310624598845687, guid: 72e37a55fa077fe4fa380a145c757d55, type: 3}
       propertyPath: DeathAudioSource
       value: 
       objectReference: {fileID: 1009596325}
