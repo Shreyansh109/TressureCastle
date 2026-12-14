@@ -7,6 +7,7 @@ public class PlayerAttackScript : MonoBehaviour
     BoxCollider2D feetCollider;
     PlayerMovement playerMovement;
     private AudioManager audioManager;
+    //private 
 
     void Start()
     {
