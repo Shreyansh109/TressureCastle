@@ -4,6 +4,12 @@ using UnityEngine.SceneManagement;
 public class DeathCanvasScript : MonoBehaviour
 {
     [SerializeField] private CoinHandler coinHandler;
+
+    void Start()
+    {
+        gameObject.SetActive(false);
+    }
+
     public void Retry()
     {
         Time.timeScale = 1f;
@@ -21,7 +27,11 @@ public class DeathCanvasScript : MonoBehaviour
 
     public void Quit()
     {
+        #if UNITY_EDITOR
+        UnityEditor.EditorApplication.isPlaying = false;
+        #else
         Application.Quit();
+        #endif
     }
 
     public void MainMenu()
