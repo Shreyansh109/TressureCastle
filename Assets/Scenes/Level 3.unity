@@ -59670,6 +59670,18 @@ PrefabInstance:
       propertyPath: coinSound
       value: 
       objectReference: {fileID: 1015354332}
+    - target: {fileID: 1406575127863539746, guid: 72e37a55fa077fe4fa380a145c757d55, type: 3}
+      propertyPath: BGM
+      value: 
+      objectReference: {fileID: 1007878516}
+    - target: {fileID: 1406575127863539746, guid: 72e37a55fa077fe4fa380a145c757d55, type: 3}
+      propertyPath: LoseMusic
+      value: 
+      objectReference: {fileID: 1009596325}
+    - target: {fileID: 1406575127863539746, guid: 72e37a55fa077fe4fa380a145c757d55, type: 3}
+      propertyPath: DeathAudioSource
+      value: 
+      objectReference: {fileID: 1009596325}
     - target: {fileID: 2981611019872110164, guid: 72e37a55fa077fe4fa380a145c757d55, type: 3}
       propertyPath: canvasPressClimb
       value: 
@@ -59762,22 +59774,6 @@ PrefabInstance:
       propertyPath: 'healthIcons.Array.data[2]'
       value: 
       objectReference: {fileID: 172809188}
-    - target: {fileID: 7576310624598845687, guid: 72e37a55fa077fe4fa380a145c757d55, type: 3}
-      propertyPath: BGM
-      value: 
-      objectReference: {fileID: 1007878516}
-    - target: {fileID: 7576310624598845687, guid: 72e37a55fa077fe4fa380a145c757d55, type: 3}
-      propertyPath: LoseMusic
-      value: 
-      objectReference: {fileID: 1009596325}
-    - target: {fileID: 7576310624598845687, guid: 72e37a55fa077fe4fa380a145c757d55, type: 3}
-      propertyPath: enemyDieSound
-      value: 
-      objectReference: {fileID: 8300000, guid: 444b1e21a26758140a652bf324d02ab1, type: 3}
-    - target: {fileID: 7576310624598845687, guid: 72e37a55fa077fe4fa380a145c757d55, type: 3}
-      propertyPath: DeathAudioSource
-      value: 
-      objectReference: {fileID: 1009596325}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -60134,6 +60130,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3466202261644448706, guid: e44913f227e154349973af2dd7b277df, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1099582295}
+    - target: {fileID: 6014072278816447706, guid: e44913f227e154349973af2dd7b277df, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 1099582295}

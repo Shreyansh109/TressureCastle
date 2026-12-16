@@ -66,4 +66,9 @@ public class UiManager : MonoBehaviour
         PauseMenuPanel.SetActive(true);
     }
 
+    public void ToggleMute()
+    {
+        GameAudioSettings.SetMuted(!GameAudioSettings.IsMuted);
+    }
+
 }

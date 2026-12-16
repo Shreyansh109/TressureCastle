@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using System;
 
 public class AudioManager : MonoBehaviour
 {
@@ -21,9 +22,14 @@ public class AudioManager : MonoBehaviour
     [Header("Enemy Sound")]
     [SerializeField] AudioClip enemyDieSound;
 
+    private AudioSource[] audioSources;
+
 
     bool DieSFXplayed = false;
+    private bool isAudioMuted = false;
+
     Vector2 movementInput;
+
 
     void Update()
     {
@@ -43,7 +49,7 @@ public class AudioManager : MonoBehaviour
     {
         if (LayerMask.LayerToName(collision.gameObject.layer) == "Hazards")
         {
-            //playerAudioSource.PlayOneShot(hazardsSound);
+            playerAudioSource.PlayOneShot(hazardsSound);
         }
     }
 

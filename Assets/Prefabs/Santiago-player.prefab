@@ -5440,12 +5440,12 @@ GameObject:
   - component: {fileID: 3219940355199029380}
   - component: {fileID: 2981611019872110164}
   - component: {fileID: 7266095019291213179}
-  - component: {fileID: 7576310624598845687}
   - component: {fileID: 6046188361856742668}
   - component: {fileID: 836725886625205717}
   - component: {fileID: 3373732817002939100}
   - component: {fileID: 8607037423333853595}
   - component: {fileID: 7094189199052010916}
+  - component: {fileID: 1406575127863539746}
   m_Layer: 3
   m_Name: Santiago-player
   m_TagString: Player
@@ -5725,27 +5725,6 @@ MonoBehaviour:
   playerMovement: {fileID: 2981611019872110164}
   particleSystem: {fileID: 7445919872290570666}
   deathCanvas: {fileID: 0}
---- !u!114 &7576310624598845687
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5913314406794371725}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2037e6d425b5c984e8aeec382e9c5f0d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::AudioManager
-  BGM: {fileID: 0}
-  LoseMusic: {fileID: 0}
-  playerMovement: {fileID: 2981611019872110164}
-  DeathAudioSource: {fileID: 0}
-  playerAudioSource: {fileID: 8607037423333853595}
-  jumpSound: {fileID: 8300000, guid: 8a40ea6a3601db241aa3369e15736aa6, type: 3}
-  runSound: {fileID: 8300000, guid: db95a801cd85fed499932d0d362f6f45, type: 3}
-  hazardsSound: {fileID: 8300000, guid: 05c5569ef69bc4c459a07b5fb2fb92f7, type: 3}
-  enemyDieSound: {fileID: 8300000, guid: dd375160627d7f44485b2344a5cd0739, type: 3}
 --- !u!114 &6046188361856742668
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5897,6 +5876,27 @@ MonoBehaviour:
   CoinCanvas: {fileID: 0}
   PauseMenuPanel: {fileID: 0}
   PauseButton: {fileID: 0}
+--- !u!114 &1406575127863539746
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5913314406794371725}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2037e6d425b5c984e8aeec382e9c5f0d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioManager
+  BGM: {fileID: 0}
+  LoseMusic: {fileID: 0}
+  playerMovement: {fileID: 2981611019872110164}
+  DeathAudioSource: {fileID: 0}
+  playerAudioSource: {fileID: 8607037423333853595}
+  jumpSound: {fileID: 8300000, guid: 8a40ea6a3601db241aa3369e15736aa6, type: 3}
+  runSound: {fileID: 8300000, guid: db95a801cd85fed499932d0d362f6f45, type: 3}
+  hazardsSound: {fileID: 8300000, guid: 05c5569ef69bc4c459a07b5fb2fb92f7, type: 3}
+  enemyDieSound: {fileID: 8300000, guid: 444b1e21a26758140a652bf324d02ab1, type: 3}
 --- !u!1001 &7422054054718892317
 PrefabInstance:
   m_ObjectHideFlags: 0
