@@ -426,6 +426,14 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -118.98906
       objectReference: {fileID: 0}
+    - target: {fileID: 3466202261644448706, guid: e44913f227e154349973af2dd7b277df, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1948654529}
+    - target: {fileID: 3466202261644448706, guid: e44913f227e154349973af2dd7b277df, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: Pause
+      objectReference: {fileID: 0}
     - target: {fileID: 5589412518399039387, guid: e44913f227e154349973af2dd7b277df, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -481,6 +489,14 @@ PrefabInstance:
     - target: {fileID: 6148765607354112049, guid: e44913f227e154349973af2dd7b277df, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6246495657421021544, guid: e44913f227e154349973af2dd7b277df, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1948654529}
+    - target: {fileID: 6246495657421021544, guid: e44913f227e154349973af2dd7b277df, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: Resume
       objectReference: {fileID: 0}
     - target: {fileID: 6683279981314243738, guid: e44913f227e154349973af2dd7b277df, type: 3}
       propertyPath: m_IsActive
@@ -8590,7 +8606,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1276867823825908881, guid: d1e506175ad3bf848b2be096169ef998, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1.7821984
+      value: -1.771419
       objectReference: {fileID: 0}
     - target: {fileID: 1276867823825908881, guid: d1e506175ad3bf848b2be096169ef998, type: 3}
       propertyPath: m_LocalPosition.y
